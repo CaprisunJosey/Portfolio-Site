@@ -1,0 +1,265 @@
+body {
+    background-color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: auto;
+     
+}
+
+@media screen and (max-width:600px) {
+  div.flex-container {
+    flex-direction: column;
+  }
+}
+
+
+#Logo{
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  opacity: 1.0;
+  position: relative;
+  bottom: 150px;
+  
+
+  animation-name: pop;
+  animation-duration: 0.7s;
+  transition-timing-function: ease-in-out;
+
+
+
+}
+
+@keyframes pop{
+    0% {scale: 3;}
+    100% {scale: 1;}
+    
+}
+
+
+
+img.logo{
+    
+    object-fit:contain;
+    opacity: 1.0;
+}
+#scroll{
+    
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    font-size: xx-small;
+    position: relative;
+    bottom: 150px;
+
+    animation-iteration-count: infinite;
+    animation-duration: 2s;
+    animation-name: floaty;
+}
+@keyframes floaty{
+   0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-30px); }
+ }
+
+
+
+
+ 
+#scroll:hover{
+
+    cursor: var(--cursor);
+
+}
+
+
+#info{
+    align-content: space-between;
+    position: sticky;
+    display: flex;
+    flex-direction: column;
+    margin-left: 10px;
+    height: fit-content;
+    z-index: 2;
+    
+    
+}
+
+h1{
+    color: var(-webkit-text-fill-color);
+}
+
+#Navigator{
+    position: sticky;
+    top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 50px;
+    width: auto;
+    min-width: 200px;
+    padding: 10px;
+    margin-left: 550px; 
+    margin-right: 550px; 
+    border-radius: 8px;
+    background-color: rgba(88, 88, 88, 0.551);
+    z-index: 3;
+}
+
+
+:root{
+    -webkit-text-fill-color: rgb(255, 255, 255, 1);
+    --font-size: 16px;
+    --border: none;
+    --cursor: pointer;
+
+}
+.Home{
+    font-size: var(--font-size);
+    color: (-webkit-text-fill-color);
+    background-color: rgb(10, 10, 10, 0);
+    border: var(--border);
+}
+
+.Home:hover{
+  background-color: rgb(10, 10, 10, 1);  
+   border-radius: 8px;
+   padding: auto;
+   height: 50px;
+   width: 125px;
+   
+   cursor: var(--cursor);
+   
+}
+.portfolio{
+     
+    font-size: var(--font-size);
+    color: (-webkit-text-fill-color);
+    background-color: rgb(10, 10, 10, 0);
+    border: var(--border);
+    
+}
+
+.portfolio:hover{
+  background-color: rgb(10, 10, 10, 1);  
+   border-radius: 8px;
+   padding: auto;
+   height: 50px;
+   width: 100px;
+   cursor: var(--cursor);
+   
+
+}
+
+.About_josey{
+    font-size: var(--font-size);
+    color: (-webkit-text-fill-color);
+    background-color: rgb(10, 10, 10, 0);
+     
+     border: var(--border);
+    
+}
+
+.About_josey:hover{
+  background-color: rgb(10, 10, 10, 1);  
+   border-radius: 8px;
+   padding: auto;
+   height: 50px;
+   width: 100px;
+   cursor: var(--cursor);
+   
+}
+
+#tootle{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    position: relative;
+    bottom: 100px;
+
+
+
+}
+
+#Work{
+    display: grid;
+   grid-template-columns: repeat(2,  1fr);
+    position: relative;
+    left: 50px;
+    right: 10px;
+  
+    margin: 100px;
+    z-index: 1;
+    bottom: 150px;
+}
+
+#Work img{
+    object-fit: cover;
+    width: 525px;
+    height: 400px;
+   
+    overflow: hidden;
+    aspect-ratio: 1;
+    border-radius: 15px;
+     opacity: 0.6;
+    
+}
+
+#Work img:hover{
+    opacity: 1.0;
+    cursor: var(--cursor);
+    scale: 1.05;
+}
+
+h2{
+    color: var(-webkit-text-fill-color);
+}
+
+p{
+    color: var(-webkit-text-fill-color);
+}
+
+#Work button {
+    all: unset;
+    
+}
+/*links */
+   
+
+#About_me{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center; 
+    flex-direction: column;
+    z-index: -2; 
+     position: relative;
+    bottom: 100px;
+}
+
+#About_me img{
+    object-fit: cover;
+    width: 625px;
+    height: 400px;
+    aspect-ratio: 1;
+    border-radius: 20px;
+    padding: 5px;
+}
+
+
+.titlee{
+    justify-self: center;
+}
+
+.bleepar{
+    justify-self: center;
+}
+#contact{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+    margin: 10px;
+    padding: 10px;
+    z-index: -1;
+}  
